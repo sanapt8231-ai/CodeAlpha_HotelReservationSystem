@@ -1,0 +1,1 @@
+Customer: Tanvi, Room: 101, Type: Standard
